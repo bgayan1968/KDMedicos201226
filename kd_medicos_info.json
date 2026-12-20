@@ -1,0 +1,18 @@
+{
+  "document_notice": "DEMO DATA ONLY. The shop hours and consultation schedule/fee below are illustrative examples, not verified KD Medicos information. Replace them with confirmed details before publishing or relying on them.",
+  "shop_hours": {
+    "days_open": "Monday to Saturday (demo example only; not verified).",
+    "opening_time": "9:00 AM (demo example only; not verified).",
+    "closing_time": "9:00 PM (demo example only; not verified).",
+    "sunday": "Closed (demo example only; not verified)."
+  },
+  "medical_practitioner": {
+    "name": "NOT PROVIDED — enter the practitioner's verified name.",
+    "specialties": "NOT PROVIDED — enter verified specialties.",
+    "qualifications": "NOT PROVIDED — enter verified qualifications."
+  },
+  "consultations": {
+    "days_and_times": "Monday to Saturday, 10:00 AM to 1:00 PM (demo example only; not verified).",
+    "fees": "INR 300 per consultation (demo example only; not verified)."
+  }
+}
